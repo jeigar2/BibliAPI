@@ -1,0 +1,458 @@
+[
+  {
+    "Libro": "Génesis",
+    "Abrev": "Gn",
+    "Total": 50,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Éxodo",
+    "Abrev": "Éx",
+    "Total": 40,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Levítico",
+    "Abrev": "Lv",
+    "Total": 27,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Números",
+    "Abrev": "Nm",
+    "Total": 36,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Deuteronomio",
+    "Abrev": "Dt",
+    "Total": 34,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Josué",
+    "Abrev": "Jos",
+    "Total": 24,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Jueces",
+    "Abrev": "Jc",
+    "Total": 21,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "1_Samuel",
+    "Abrev": "1_Sm",
+    "Total": 31,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "2_Samuel",
+    "Abrev": "2_Sm",
+    "Total": 24,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "1_Reyes",
+    "Abrev": "1_Re",
+    "Total": 22,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "2_Reyes",
+    "Abrev": "2_Re",
+    "Total": 25,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Isaías",
+    "Abrev": "Is",
+    "Total": 66,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Jeremías",
+    "Abrev": "Jr",
+    "Total": 52,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Ezequiel",
+    "Abrev": "Ez",
+    "Total": 48,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Oseas",
+    "Abrev": "Os",
+    "Total": 14,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Joel",
+    "Abrev": "Jl",
+    "Total": 4,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Amós",
+    "Abrev": "Am",
+    "Total": 9,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Abdías",
+    "Abrev": "Abd",
+    "Total": 1,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Jonás",
+    "Abrev": "Jon",
+    "Total": 4,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Miqueas",
+    "Abrev": "Mi",
+    "Total": 7,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Nahún",
+    "Abrev": "Na",
+    "Total": 3,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Habacuc",
+    "Abrev": "Hab",
+    "Total": 3,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Sofonías",
+    "Abrev": "So",
+    "Total": 3,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Ageo",
+    "Abrev": "Ag",
+    "Total": 2,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Zacarías",
+    "Abrev": "Za",
+    "Total": 14,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Malaquías",
+    "Abrev": "Mal",
+    "Total": 3,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Salmos",
+    "Abrev": "Sal",
+    "Total": 150,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Job",
+    "Abrev": "Job",
+    "Total": 42,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Proverbios",
+    "Abrev": "Pr",
+    "Total": 31,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Rut",
+    "Abrev": "Rt",
+    "Total": 4,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Cantar_de_los_Cantares",
+    "Abrev": "Cant",
+    "Total": 8,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Eclesiastés",
+    "Abrev": "Ec",
+    "Total": 12,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Lamentaciones",
+    "Abrev": "Lam",
+    "Total": 5,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Ester",
+    "Abrev": "Est",
+    "Total": 10,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Daniel",
+    "Abrev": "Dn",
+    "Total": 12,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "1_Crónicas",
+    "Abrev": "1_Cr",
+    "Total": 29,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "2_Crónicas",
+    "Abrev": "2_Cr",
+    "Total": 36,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Esdras",
+    "Abrev": "Es",
+    "Total": 10,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Nehemías",
+    "Abrev": "Ne",
+    "Total": 13,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Judit",
+    "Abrev": "Jdt",
+    "Total": 16,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Tobías",
+    "Abrev": "Tob",
+    "Total": 14,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "1_Macabeos",
+    "Abrev": "1_Mac",
+    "Total": 16,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "2_Macabeos",
+    "Abrev": "2_Mac",
+    "Total": 15,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Sabiduría",
+    "Abrev": "Sab",
+    "Total": 19,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Sirácides_o_Eclesiástico",
+    "Abrev": "Si",
+    "Total": 51,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Baruc",
+    "Abrev": "Ba",
+    "Total": 5,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Carta Jeremias",
+    "Abrev": "C-Jr",
+    "Total": 1,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Mateo",
+    "Abrev": "Mt",
+    "Total": 28,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Marcos",
+    "Abrev": "Mc",
+    "Total": 16,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Lucas",
+    "Abrev": "Lc",
+    "Total": 24,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Juan",
+    "Abrev": "Jn",
+    "Total": 21,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Hechos_de_los_Apóstoles",
+    "Abrev": "Hch",
+    "Total": 28,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Romanos",
+    "Abrev": "Rom",
+    "Total": 16,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "1_Corintios",
+    "Abrev": "1_Co",
+    "Total": 16,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "2_Corintios",
+    "Abrev": "2_Co",
+    "Total": 13,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Gálatas",
+    "Abrev": "Gál",
+    "Total": 6,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Efesios",
+    "Abrev": "Ef",
+    "Total": 6,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Filipenses",
+    "Abrev": "Flp",
+    "Total": 4,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Colosenses",
+    "Abrev": "Col",
+    "Total": 4,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "1_Tesalonicenses",
+    "Abrev": "1_Tes",
+    "Total": 5,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "2_Tesalonicenses",
+    "Abrev": "2_Tes",
+    "Total": 3,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "1_Timoteo",
+    "Abrev": "1_Tim",
+    "Total": 6,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "2_Timoteo",
+    "Abrev": "2_Tim",
+    "Total": 4,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Tito",
+    "Abrev": "Ti",
+    "Total": 3,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Filemón",
+    "Abrev": "Flm",
+    "Total": 1,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Hebreos",
+    "Abrev": "Heb",
+    "Total": 13,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Santiago",
+    "Abrev": "St",
+    "Total": 5,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "1_Pedro",
+    "Abrev": "1_Pe",
+    "Total": 5,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "2_Pedro",
+    "Abrev": "2_Pe",
+    "Total": 3,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "1_Juan",
+    "Abrev": "1_Jn",
+    "Total": 5,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "2_Juan",
+    "Abrev": "2_Jn",
+    "Total": 1,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "3_Juan",
+    "Abrev": "3_Jn",
+    "Total": 1,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Judas",
+    "Abrev": "Jud",
+    "Total": 1,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Apocalipsis",
+    "Abrev": "Ap",
+    "Total": 22,
+    "Testamento": "NT"
+  },
+  {
+    "Libro": "Ester_Suplemento_Griego",
+    "Abrev": "E-S-G",
+    "Total": 10,
+    "Testamento": "AT"
+  },
+  {
+    "Libro": "Daniel_Suplemento_Griego",
+    "Abrev": "D-S-G",
+    "Total": 14,
+    "Testamento": "AT"
+  }
+]
