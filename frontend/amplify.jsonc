@@ -5,7 +5,7 @@
     "preview": {}
   },
   "deploy": {
-    "install": "npm ci",
+    "install": "npm ci --include=dev",
     "build": "npm run build",
     "output_directory": "dist"
   }
